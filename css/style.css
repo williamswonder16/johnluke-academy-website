@@ -632,3 +632,32 @@ a {
         grid-template-columns: 1fr;
     }
 }
+
+/* INNER PAGE BANNER */
+
+.page-banner {
+    background: linear-gradient(110deg, #091c30, #183d5d);
+    color: white;
+    padding: 90px 0 75px;
+}
+
+.page-banner h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(36px, 5vw, 56px);
+    margin-bottom: 15px;
+}
+
+.page-banner > .container > p:not(.section-label) {
+    max-width: 620px;
+    color: #dce4ec;
+}
+
+.breadcrumb {
+    margin-top: 25px;
+    font-size: 12px;
+    color: var(--gold-light);
+}
+
+.breadcrumb a {
+    color: white;
+}
