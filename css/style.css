@@ -1,0 +1,634 @@
+
+/* =====================================
+   JOHNLUKE ACADEMY - MAIN STYLESHEET
+===================================== */
+
+:root {
+    --navy: #102943;
+    --navy-dark: #091c30;
+    --gold: #c6a15b;
+    --gold-light: #e3c98f;
+    --white: #ffffff;
+    --cream: #f8f6f1;
+    --text: #536171;
+    --border: #e7e5df;
+    --heading-font: 'Playfair Display', Georgia, serif;
+    --body-font: 'DM Sans', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* HEADER */
+
+.site-header {
+    background: var(--white);
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.06);
+}
+
+.nav-container {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.brand-mark {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: var(--gold-light);
+    font-family: var(--heading-font);
+    font-size: 20px;
+    font-weight: 800;
+    border: 2px solid var(--gold);
+}
+
+.brand-name {
+    display: flex;
+    flex-direction: column;
+    color: var(--navy);
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+.brand-name strong {
+    font-size: 16px;
+}
+
+.brand-name small {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--gold);
+    margin-top: 4px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.main-nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--gold);
+}
+
+.nav-button,
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 25px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.nav-button {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.nav-button:hover,
+.btn-navy:hover {
+    background: var(--gold);
+    color: var(--navy-dark);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-image: url("https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=2000&q=90");
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7, 25, 44, 0.94) 0%,
+        rgba(7, 25, 44, 0.78) 48%,
+        rgba(7, 25, 44, 0.18) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.12;
+    max-width: 750px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.welcome-text h2 span,
+.campus-content h2 span,
+.cta-content h2 span {
+    color: var(--gold-light);
+}
+
+.hero-description {
+    max-width: 580px;
+    color: #e3e7ed;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy-dark);
+}
+
+.btn-gold:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 30px;
+    right: 5%;
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+/* WELCOME */
+
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.welcome-image {
+    position: relative;
+    min-height: 430px;
+}
+
+.welcome-image img {
+    height: 430px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    background: var(--navy);
+    color: var(--white);
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-label strong {
+    font-family: var(--heading-font);
+    font-size: 20px;
+}
+
+.image-label span {
+    font-size: 12px;
+    color: var(--gold-light);
+}
+
+.welcome-text h2,
+.section-heading h2,
+.campus-content h2,
+.cta-content h2 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.welcome-text h2 span,
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+.welcome-text p:not(.section-label) {
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--navy);
+    font-weight: 700;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+/* VALUES */
+
+.values-section {
+    background: var(--cream);
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading > p:last-child {
+    max-width: 570px;
+    margin: 0 auto;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.value-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--gold);
+    box-shadow: 0 15px 35px rgba(16, 41, 67, 0.08);
+}
+
+.value-number {
+    font-family: var(--heading-font);
+    color: var(--gold);
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.value-card h3,
+.learning-card h3 {
+    color: var(--navy);
+    font-family: var(--heading-font);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* LEARNING */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.learning-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    transition: 0.3s ease;
+}
+
+.learning-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(16, 41, 67, 0.09);
+}
+
+.learning-card img {
+    height: 230px;
+}
+
+.learning-card-content {
+    padding: 27px;
+}
+
+.learning-card-content span {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.learning-card-content h3 {
+    margin-top: 10px;
+}
+
+.center-button {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.btn-navy {
+    background: var(--navy);
+    color: var(--white);
+}
+
+/* CAMPUS */
+
+.campus-section {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(8, 29, 49, 0.95), rgba(8, 29, 49, 0.48)),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1800&q=85") center/cover;
+    color: var(--white);
+}
+
+.campus-content > div {
+    max-width: 650px;
+    padding: 75px 0;
+}
+
+.campus-content h2 {
+    color: var(--white);
+}
+
+.campus-content p:not(.section-label) {
+    max-width: 540px;
+    margin-bottom: 30px;
+}
+
+/* CALL TO ACTION */
+
+.cta-section {
+    background: var(--cream);
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.cta-content h2 span {
+    color: var(--gold);
+}
+
+.cta-content > p:not(.section-label) {
+    margin-bottom: 28px;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: var(--navy-dark);
+    color: #d5dce4;
+    padding-top: 70px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+.footer-brand .brand-name {
+    color: var(--white);
+}
+
+.footer-about p {
+    max-width: 310px;
+    margin-top: 22px;
+    font-size: 13px;
+}
+
+.footer-grid h3 {
+    color: var(--gold-light);
+    font-family: var(--heading-font);
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+.footer-grid > div:not(:first-child) a {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-grid a:hover {
+    color: var(--gold-light);
+}
+
+.footer-grid > div:last-child p {
+    font-size: 13px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 20px 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .nav-container {
+        flex-wrap: wrap;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    .value-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-grid {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 700px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .nav-container {
+        justify-content: space-between;
+    }
+
+    .main-nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding: 10px 0;
+    }
+
+    .main-nav a {
+        white-space: nowrap;
+    }
+
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 580px;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .welcome-grid,
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-image {
+        min-height: 320px;
+    }
+
+    .welcome-image img {
+        height: 320px;
+    }
+
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-card img {
+        height: 240px;
+    }
+
+    .campus-section {
+        min-height: 400px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .brand-name strong {
+        font-size: 13px;
+    }
+
+    .brand-mark {
+        width: 42px;
+        height: 42px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
